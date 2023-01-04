@@ -1,0 +1,36 @@
+# 4 CONCEPT SELECTION
+
+# 4.1 Objective with weightage
+|SL.NO|Objective|weightage|
+|-----|---------|---------|
+|1.|asthetics|6|
+|2.|cost|7|
+|3.|ease of use|3|
+|4.|Installation|7|
+|5.|maintainance|3|
+|6.|saftey|7|
+
+# 4.2 pugh chart
+|Design Objectives| Weights| Concept1|Concept2|Concept3|Concept4|
+|----------------|-------|--------|--------|--------|--------|
+|Asthetics|6|Datum|+|-|+|
+|Cost|7|Datum|0|+|-|
+|Installation |7|Datum|-|0|++|
+|Safety|7|Datum|0|+|+|
+|Ease of use|3|Datum|+|0|+|
+|Maintainance|3|Datum|0|-|-|
+|Score(+)|  |Datum|9|14|30|
+|Score(-)|  |Datum|-7|-9|10|
+|Total|   |Datum|2|5|20|
+
+# 4.3 function clustering
+
+
+![image](https://user-images.githubusercontent.com/120018314/210463712-eeb2be97-95a9-4aa8-ba71-277cb2ee3a16.png)
+
+# 4.4 sub-function list
+|SL.NO|Sub-function|
+|-----|------------|
+|1.|supply of paper|
+|2.|cutting of paper|
+|3.|Disposal of paper|
